@@ -16,7 +16,13 @@
                  -Dynamic binding is working with the keyword (override) and it uses the 
                   object informaiton and it occurs during the run-time.*/
             #endregion
-            #endregion 
+            #region Question02
+            /*a) This class can not be inherited.
+              b) Sealed class can not be inherited but,Sealed method can not be overriden.
+              c) No,because the keyword sealed prevent overriding the method and stop the 
+                 chain of polymorphism.*/
+            #endregion
+            #endregion
         }
     }
 }
